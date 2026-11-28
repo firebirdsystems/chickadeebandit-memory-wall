@@ -121,6 +121,9 @@
     "walls": { "column": "created_by", "on_removed": "keep" },
     "posts": { "column": "member_id", "on_removed": "keep" }
   },
+  "file_acls": {
+    "read": "rows"
+  },
   "file_columns": {
     "walls": { "list_columns": ["cover_file_ids"] },
     "posts": { "list_columns": ["file_ids"] }
