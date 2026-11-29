@@ -52,7 +52,9 @@
     "author_name",
     "body",
     "source",
-    "hidden_visibility"
+    "hidden_visibility",
+    "file_ids",
+    "cover_file_ids"
   ],
 
   "row_policies": {
